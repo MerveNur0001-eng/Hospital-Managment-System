@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="EditInformations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAnnouncements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAppointmentList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDoctorDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDoctorEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDoctorLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDoctorPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmEnteries.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPatientDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPatientEntry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPatientSignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSecretary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSecretaryDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
